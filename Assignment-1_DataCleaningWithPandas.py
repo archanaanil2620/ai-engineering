@@ -62,6 +62,7 @@ cleaned_data["city"] = cleaned_data["city"].fillna("Unknown")
 cleaned_data["age"] = cleaned_data["age"].fillna(25)
 #print(cleaned_data.to_string())
 
-#STEP10: Handling the imopossible age values like 230 age and negative age values by replacing them with 0
+#STEP10: Handling the imopossible age values like 230 age and negative age values by replacing them with 25
 cleaned_data.loc[(cleaned_data["age"] < 0) | (cleaned_data["age"] > 120), "age"] = 25
 print(cleaned_data.to_string())
+
