@@ -108,9 +108,6 @@
 
 # printMyName("Arch")
 
-
-
-
 def addTwoNumbers(a,b):
  return(a+b)
 # addTwoNumbers(5,10)
