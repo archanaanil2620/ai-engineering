@@ -48,4 +48,4 @@ cleaned_data=df.drop(columns=["remote"])
 
 #Replacing the values
 cleaned_data=cleaned_data.replace({"department":{"Data":"DATA", "Engineering":"ENGINEERING"}})
-print(cleaned_data)
+print(cleaned_data)     
